@@ -1,18 +1,14 @@
 ## Hi there 👋
 
-Hey, I'm Shaurya, a CSE undergrad at **Dayananda Sagar College of Engineering, Bengaluru** (2026 – 2030). I love fixing the real-world problems I face in everyday life by building responsive web apps and practical software, turning ideas into clean, working code. Right now I'm exploring front-end development and data visualisation, sharpening my problem solving, and getting comfortable with Git and GitHub workflows.
+Hey, I'm Shaurya, a CSE undergrad at Dayananda Sagar College of Engineering, Bengaluru (2026 – 2030). I love fixing the real-world problems I face by building responsive web apps and practical software, turning ideas into clean, working code. Right now I'm exploring front-end development and data visualisation, sharpening my problem solving, and getting comfortable with Git and GitHub workflows.I am currently open to internships and learning opportunities.
 
-## About Me 🚀
+## About
 
-- ✨ Passionate about: solving real-world problems I run into with practical software
-- 🔍 Exploring: front-end development with JavaScript and data visualisation
-- ⚙️ Practising: problem solving in Python and C++
-- 🌱 Currently learning: Git and GitHub workflows HTML, CSS, JavaScript and Chart.js
-- 🤝 Open to: internships and learning opportunities
-- 💡 Comfortable with: Python, C++
-- 📖 How to reach me: [shauryaarun03@gmail.com](mailto:shauryaarun03@gmail.com)
+- **Currently learning:** Git and GitHub workflows, front-end development with JavaScript, HTML, CSS, Chart.js
+- **Familiar with:** Python, C++, SQL
+- **Practising:** Problem solving in Python and C++
 
-## My Skills 🧠
+## Technical Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -23,8 +19,8 @@ Hey, I'm Shaurya, a CSE undergrad at **Dayananda Sagar College of Engineering, B
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## Get in Touch 📫
+## Contact Me
 
-- [LinkedIn](https://www.linkedin.com/in/shaurya-arun-459912431/)
-- [GitHub](https://github.com/ShauryaArun03)
-- [Email](mailto:shauryaarun03@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShauryaArun03)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaurya-arun-459912431/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shauryaarun03@gmail.com)
